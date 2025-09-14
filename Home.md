@@ -1,6 +1,6 @@
 # COS30018 Reports
 
-This page contains submission reports for Task 1, Task 2, and Task 3 in PDF format.
+This page contains submission reports for Task 1, Task 2, Task 3, and Task 4 in PDF format.
 
 ---
 
@@ -22,3 +22,10 @@ This page contains the Task 2 submission report in PDF format.
 This page contains the Task 3 submission report in PDF format.  
 
 [📄 Download Task 3 Report PDF](../blob/main/COS30018_Task_3.pdf)
+
+---
+
+## COS30018 Task 4 Report
+This page contains the Task 4 submission report in PDF format.  
+
+[📄 Download Task 4 Report PDF](../blob/main/COS30018_Task4_Report.pdf)
