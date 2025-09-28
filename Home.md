@@ -30,3 +30,10 @@ This page contains the Task 4 submission report in PDF format.
 This page contains the Task 5 submission report in PDF format.  
 
 [📄 Download Task 5 Report PDF](../blob/main/COS30018_Task5_Report.pdf)
+
+---
+
+## COS30018 Task 6 Report
+This page contains the Task 6 submission report in PDF format.  
+
+[📄 Download Task 6 Report PDF](../blob/main/COS30018_Task6_Report.pdf)
